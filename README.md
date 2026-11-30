@@ -77,11 +77,11 @@ Jeshu-Denzil-Deve/
 
 ## 🏆 Milestones
 
-- ✅ **Nov 3, 2026** — Course started, repo created, Git & GitHub setup
+- ✅ **Nov 3, 2026** — Course started, SDLC/Agile, repo created, Git & GitHub setup
 - ✅ **Nov 3–16, 2026** — SQL foundations: DDL, DML, queries, joins
 - ✅ **Nov 17–23, 2026** — Python + SQL integration exercises
 - ✅ **Nov 30, 2026** — SQL Mini Project completed & pushed to GitHub 🎉
-- 🔄 **Ongoing** — Python scripts, Gen AI concepts, Agile/SDLC
+- 🔄 **Ongoing** — Python scripts, Gen AI concepts
 
 ---
 
