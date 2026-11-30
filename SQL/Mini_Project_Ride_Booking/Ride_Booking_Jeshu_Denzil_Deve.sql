@@ -3363,8 +3363,8 @@ INSERT INTO ratings (rating_id, trip_id, customer_id, driver_id, rating, review_
 (851, 1199, 17, 10, 5.0, '2026-05-17'),
 (852, 1200, 94, 38, 5, '2026-04-24');
 
--- Count of Data Entered
-SELECT 'customers' AS table_name, COUNT(*) AS row_count FROM customers
+-- No of records in each table
+SELECT 'customers' AS table_name, COUNT(*) AS record_count FROM customers
 UNION ALL SELECT 'drivers', COUNT(*) FROM drivers
 UNION ALL SELECT 'vehicles', COUNT(*) FROM vehicles
 UNION ALL SELECT 'locations', COUNT(*) FROM locations
@@ -3479,7 +3479,6 @@ update customers set city = "Chennai"
 where customer_id = 1;
 
 -- 29.Delete a customer who has never booked a trip
--- sample data - a new customer
 insert into customers (full_name, age, gender, city, join_date)
 values ('Jeshu', 23, 'Male', 'Chennai', '2026-11-28');
 
@@ -3579,7 +3578,6 @@ create table sample_table(
     cust_name varchar(35) not null,
     age int
 );
-desc sample_table;
 
 -- 47.Create a table with unique vehicle numbers
 create table vehicles2(
@@ -3595,7 +3593,6 @@ create table drivers2(
     driver_name varchar(35) not null,
     driver_status varchar(35) default "Active"
 );
-desc drivers2;
 
 -- 49.Create a table with an age check constraint
 create table customers2(
@@ -3603,7 +3600,6 @@ create table customers2(
     cust_name varchar(35),
     age int check (age > 0)
 );
-desc customers2;
 
 -- 50.Create a child table with a customer foreign key
 create table trips2(
@@ -3612,7 +3608,6 @@ create table trips2(
     location_id int,
     foreign key (customer_id) references customers2(cust_id)
 );
-desc trips2;
 
 -- Datas for Qn 51. and 52.
 insert into sample_table (cust_id, cust_name, age)
@@ -3810,7 +3805,7 @@ select c.full_name,lag(t.fare) over(partition by t.customer_id order by booking_
 from customers c join trips t on c.customer_id = t.customer_id;
 
 -- 75.Show next trip fare for each customer
-select c.full_name,lead(t.fare) over(partition by t.customer_id order by booking_date) as Prev_Trip_Fare
+select c.full_name,lead(t.fare) over(partition by t.customer_id order by booking_date) as Next_Trip_Fare
 from customers c join trips t on c.customer_id = t.customer_id;
 
 -- 76.Divide drivers into four earnings groups
