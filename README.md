@@ -47,11 +47,12 @@
 ```
 Jeshu-Denzil-Deve/
 ├── 📁 Git_and_Github/  (3 files)
-├── 📁 Python/  (4 files)
+├── 📁 Python/  (5 files)
 │   ├── 📁 23.11.2026/  (1 file)
 │   ├── 📁 25.11.2026/  (1 file)
 │   ├── 📁 26.11.2026/  (1 file)
-│   └── 📁 27.11.2026/  (1 file)
+│   ├── 📁 27.11.2026/  (1 file)
+│   └── 📁 Practice_Python/  (1 file)
 └── 📁 SQL/  (31 files)
     ├── 📁 10.11.2026/  (4 files)
     ├── 📁 11.11.2026/  (1 file)
