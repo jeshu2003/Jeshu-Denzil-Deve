@@ -46,9 +46,29 @@
 <!--REPO_TREE-->
 ```
 Jeshu-Denzil-Deve/
-├── 📁 SQL/ (file count updates automatically)
-├── 📁 Python/
-└── 📁 Git_and_Github/
+├── 📁 Git_and_Github/  (3 files)
+├── 📁 Python/  (4 files)
+│   ├── 📁 23.11.2026/  (1 file)
+│   ├── 📁 25.11.2026/  (1 file)
+│   ├── 📁 26.11.2026/  (1 file)
+│   └── 📁 27.11.2026/  (1 file)
+└── 📁 SQL/  (31 files)
+    ├── 📁 10.11.2026/  (4 files)
+    ├── 📁 11.11.2026/  (1 file)
+    ├── 📁 12.11.2026/  (1 file)
+    ├── 📁 13.11.2026/  (1 file)
+    ├── 📁 16.11.2026/  (1 file)
+    ├── 📁 17.11.2026/  (1 file)
+    ├── 📁 18.11.2026/  (1 file)
+    ├── 📁 19.11.2026/  (1 file)
+    ├── 📁 20.11.2026/  (1 file)
+    ├── 📁 3.11.2026/  (1 file)
+    ├── 📁 4.11.2026/  (3 files)
+    ├── 📁 5.11.2026/  (1 file)
+    ├── 📁 6.11.2026/  (3 files)
+    ├── 📁 Mini_Project_Ride_Booking/  (3 files)
+    ├── 📁 Mock_Interview/  (1 file)
+    └── 📁 Practice_SQL/  (7 files)
 ```
 <!--/REPO_TREE-->
 
