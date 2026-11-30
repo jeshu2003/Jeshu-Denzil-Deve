@@ -1,83 +1,107 @@
-🟢 Active Gen AI Course Nov 2026 CSE Final Year
+<div align="center">
 
-# Jeshu Denzil Deve Progress Tracker
+# 🚀 Jeshu Denzil Deve — Gen AI Course Progress Tracker
 
-Tracking my learning journey across SQL, Python, Git & GitHub — updated live from GitHub activity.
+**Tracking my learning journey across SQL, Python, Git & GitHub**
 
-📍 Chennai, India 🎓 Final Year CSE [⬡ jeshu2003/Jeshu-Denzil-Deve](https://github.com/jeshu2003/Jeshu-Denzil-Deve)
+[![Course](https://img.shields.io/badge/Course-Gen%20AI-blue?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/jeshu2003/Jeshu-Denzil-Deve)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)](https://github.com/jeshu2003/Jeshu-Denzil-Deve)
+[![Duration](https://img.shields.io/badge/Duration-Nov%203%20–%2030%2C%202026-orange?style=for-the-badge)](https://github.com/jeshu2003/Jeshu-Denzil-Deve)
+[![Commits](https://img.shields.io/badge/Commits-68-purple?style=for-the-badge&logo=github)](https://github.com/jeshu2003/Jeshu-Denzil-Deve/commits/main)
 
-Overview
+📍 Chennai, India &nbsp;|&nbsp; 🎓 Final Year CSE &nbsp;|&nbsp; 🔗 [Live Progress Dashboard](https://claude.ai/artifact/Fdor8ka96sycJJEaVpz7Tg)
 
-Modules
+</div>
 
-Activity
+---
 
-Commit Activity — Nov 2026 68 total commits
+## 📊 Module Progress
 
-SQL
+| Module | Progress | Status |
+|--------|----------|--------|
+| 🟢 SQL & Database | ![92%](https://progress-bar.xyz/92/?title=SQL&width=300&color=3fb950) | ✅ Mini Project Done |
+| 🔵 Python Programming | ![78%](https://progress-bar.xyz/78/?title=Python&width=300&color=58a6ff) | 🔄 In Progress |
+| 🟣 Git & GitHub | ![85%](https://progress-bar.xyz/85/?title=Git&width=300&color=bc8cff) | ✅ Complete |
+| 🟠 Gen AI Concepts | ![60%](https://progress-bar.xyz/60/?title=GenAI&width=300&color=f78166) | 🔄 In Progress |
+| 🟡 Agile & SDLC | ![70%](https://progress-bar.xyz/70/?title=Agile&width=300&color=d29922) | 🔄 In Progress |
 
-Python
+---
 
-Git & GitHub
+## 📈 Commit Activity (Nov 2026)
 
-Module Completion
+> 68 commits across 4 weeks — SQL heavy, Python growing
 
-● SQL & Database 92%
+| Week | SQL | Python | Git & GitHub | Total |
+|------|-----|--------|--------------|-------|
+| Nov 3–9 | ████████ 8 | ██ 2 | ████ 4 | **14** |
+| Nov 10–16 | ████████████ 12 | ████ 4 | ███ 3 | **19** |
+| Nov 17–23 | ██████████ 10 | ███████ 7 | ██ 2 | **19** |
+| Nov 24–30 | ████████ 8 | █████ 5 | ███ 3 | **16** |
+| **Total** | **38** | **18** | **12** | **68** |
 
-● Python Programming 78%
+---
 
-● Git & GitHub 85%
+## 🗂️ Repository Structure
 
-● Gen AI Concepts 60%
+```
+Jeshu-Denzil-Deve/
+├── 📁 SQL/              # SQL queries, mini project, MySQL Workbench exercises
+├── 📁 Python/           # Python scripts and practice exercises  
+└── 📁 Git_and_Github/   # Git commands, workflows, GitHub practice
+```
 
-● Agile & SDLC 70%
+---
 
-Contribution Heatmap — Nov 2026
+## 🏆 Milestones
 
-Week 1 Week 2 Week 3 Week 4
+- ✅ **Nov 3, 2026** — Course started, repo created, Git & GitHub setup
+- ✅ **Nov 3–16, 2026** — SQL foundations: DDL, DML, queries, joins
+- ✅ **Nov 17–23, 2026** — Python + SQL integration exercises
+- ✅ **Nov 30, 2026** — SQL Mini Project completed & pushed to GitHub 🎉
+- 🔄 **Ongoing** — Python scripts, Gen AI concepts, Agile/SDLC
 
-Each cell = one day. Darker green = more commits that day.
+---
 
-Quick Stats
+## 🛠️ Topics Covered
 
-68
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Gen AI](https://img.shields.io/badge/Gen%20AI-412991?style=flat-square&logo=openai&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile-0052CC?style=flat-square&logo=jira&logoColor=white)
+![SDLC](https://img.shields.io/badge/SDLC-FF6B6B?style=flat-square)
 
-Commits
+---
 
-3
+## 📊 GitHub Stats
 
-Modules
+<div align="center">
 
-27d
+![Jeshu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jeshu2003&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
 
-Duration
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jeshu2003&layout=compact&theme=github_dark&hide_border=true)
 
-77%
+![GitHub Streak](https://streak-stats.demolab.com?user=jeshu2003&theme=github-dark-blue&hide_border=true)
 
-Complete
+</div>
 
-Commits by Module
+---
 
-SQL · Python · Git & GitHub
+## 🔗 Interactive Dashboard
 
-Milestones
+> GitHub README can't display JavaScript charts. Click below for the **full interactive version** with live charts, heatmap, and animated progress bars:
 
-SQL Mini Project
+<div align="center">
 
-Nov 30, 2026 · Completed
+**[👉 View Full Progress Dashboard](https://claude.ai/artifact/Fdor8ka96sycJJEaVpz7Tg)**
 
-Python Exercises
+</div>
 
-Nov 20–28 · In Progress
+---
 
-Git & GitHub Setup
+<div align="center">
 
-Nov 3, 2026 · Done
+*Last updated: Nov 30, 2026 &nbsp;•&nbsp; Made with ❤️ by [Jeshu Denzil Deve](https://github.com/jeshu2003)*
 
-Course Started
-
-Nov 3, 2026 · Day 1
-
-Topics Covered
-
-MySQL SQL Workbench Python Git GitHub Gen AI Agile SDLC
+</div>
