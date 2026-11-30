@@ -6,8 +6,8 @@
 
 [![Course](https://img.shields.io/badge/Course-Gen%20AI-blue?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/jeshu2003/Jeshu-Denzil-Deve)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)](https://github.com/jeshu2003/Jeshu-Denzil-Deve)
-[![Duration](https://img.shields.io/badge/Duration-Nov%203%20–%2030%2C%202026-orange?style=for-the-badge)](https://github.com/jeshu2003/Jeshu-Denzil-Deve)
-[![Commits](https://img.shields.io/badge/Commits-68-purple?style=for-the-badge&logo=github)](https://github.com/jeshu2003/Jeshu-Denzil-Deve/commits/main)
+[![Today](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ftimeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FKolkata&query=%24.date&label=Today&color=orange&style=for-the-badge&cacheSeconds=300)](https://github.com/jeshu2003/Jeshu-Denzil-Deve)
+[![Commits](https://img.shields.io/github/commit-activity/t/jeshu2003/Jeshu-Denzil-Deve?style=for-the-badge&logo=github&label=Commits&color=purple)](https://github.com/jeshu2003/Jeshu-Denzil-Deve/commits/main)
 
 📍 Chennai, India &nbsp;|&nbsp; 🎓 Final Year CSE &nbsp;|&nbsp; 🔗 [Live Progress Dashboard](https://claude.ai/artifact/Fdor8ka96sycJJEaVpz7Tg)
 
@@ -43,12 +43,14 @@
 
 ## 🗂️ Repository Structure
 
+<!--REPO_TREE-->
 ```
 Jeshu-Denzil-Deve/
-├── 📁 SQL/              # SQL queries, mini project, MySQL Workbench exercises
-├── 📁 Python/           # Python scripts and practice exercises  
-└── 📁 Git_and_Github/   # Git commands, workflows, GitHub practice
+├── 📁 SQL/ (file count updates automatically)
+├── 📁 Python/
+└── 📁 Git_and_Github/
 ```
+<!--/REPO_TREE-->
 
 ---
 
@@ -102,6 +104,8 @@ Jeshu-Denzil-Deve/
 
 <div align="center">
 
-*Last updated: Nov 30, 2026 &nbsp;•&nbsp; Made with ❤️ by [Jeshu Denzil Deve](https://github.com/jeshu2003)*
+![Last Commit](https://img.shields.io/github/last-commit/jeshu2003/Jeshu-Denzil-Deve?style=flat-square&label=Last%20updated)
+
+*Made with ❤️ by [Jeshu Denzil Deve](https://github.com/jeshu2003)*
 
 </div>
