@@ -9,7 +9,7 @@
 [![Today](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ftimeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FKolkata&query=%24.date&label=Today&color=orange&style=for-the-badge&cacheSeconds=300)](https://github.com/jeshu2003/Jeshu-Denzil-Deve)
 [![Commits](https://img.shields.io/github/commit-activity/t/jeshu2003/Jeshu-Denzil-Deve?style=for-the-badge&logo=github&label=Commits&color=purple)](https://github.com/jeshu2003/Jeshu-Denzil-Deve/commits/main)
 
-📍 Chennai, India &nbsp;|&nbsp; 🎓 Final Year CSE &nbsp;|&nbsp; 🔗 [Live Progress Dashboard](https://claude.ai/artifact/Fdor8ka96sycJJEaVpz7Tg)
+📍 Chennai, India &nbsp;|&nbsp; 🎓 CSE Graduate &nbsp;|&nbsp; 🔗 [Live Progress Dashboard](https://claude.ai/artifact/Fdor8ka96sycJJEaVpz7Tg)
 
 </div>
 
