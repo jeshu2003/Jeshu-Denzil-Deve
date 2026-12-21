@@ -1,0 +1,4 @@
+This is an example for file handling write mode
+Customer Info
+Customer Name: Deva
+Customer Age: 25
