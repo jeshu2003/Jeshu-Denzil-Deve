@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Sam",
+    "id": 7,
+    "course": "CS"
+  },
+  {
+    "name": "Tharun",
+    "id": 11,
+    "course": "AI"
+  },
+  {
+    "name": "Harish",
+    "id": 21,
+    "course": "DA"
+  },
+  {
+    "name": "Aaron",
+    "id": 8,
+    "course": "CS"
+  },
+  {
+    "id": 40,
+    "name": "Jeshu",
+    "course": "GenAI"
+  },
+  {
+    "id": 17,
+    "name": "Arun",
+    "course": "DE"
+  }
+]
