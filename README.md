@@ -46,8 +46,8 @@
 <!--REPO_TREE-->
 ```
 Jeshu-Denzil-Deve/
-├── 📁 GenAI/  (1 file)
-│   └── 📁 Libraries/  (1 file)
+├── 📁 GenAI/  (2 files)
+│   └── 📁 Libraries/  (2 files)
 ├── 📁 Git_and_Github/  (3 files)
 ├── 📁 Python/  (49 files)
 │   ├── 📁 01.12.2026/  (1 file)
